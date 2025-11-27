@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Довідник | HTML GURU</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Source+Code+Pro&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">HTML<span>GURU</span></div>
+        <nav class="top-nav">
+            <a href="index.html">Головна</a>
+            <a href="reference.html" class="active" style="color: #e44d26;">Довідник тегів</a>
+            <a href="resources.html">Джерела</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        
+        <aside class="sidebar">
+            <h3>Категорії</h3>
+            <ul>
+                <li><a href="#structural">Структурні</a></li>
+                <li><a href="#text">Текстові</a></li>
+                <li><a href="#media">Медіа</a></li>
+                <li><a href="#forms">Форми</a></li>
+            </ul>
+        </aside>
+
+        <main class="content">
+            <h1>Довідник основних тегів</h1>
+            <p>Короткий опис найпопулярніших тегів HTML5.</p>
+
+            <section id="structural">
+                <h2>Структурні теги</h2>
+                <table class="styled-table">
+                    <thead>
+                        <tr>
+                            <th width="20%">Тег</th>
+                            <th>Опис</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>&lt;html&gt;</td><td>Кореневий елемент сторінки.</td></tr>
+                        <tr><td>&lt;head&gt;</td><td>Містить метадані, заголовок, підключення стилів.</td></tr>
+                        <tr><td>&lt;body&gt;</td><td>Видима частина документа.</td></tr>
+                        <tr><td>&lt;div&gt;</td><td>Універсальний блок-контейнер.</td></tr>
+                        <tr><td>&lt;span&gt;</td><td>Універсальний рядковий контейнер.</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section id="text">
+                <h2>Робота з текстом</h2>
+                <table class="styled-table">
+                    <thead>
+                        <tr>
+                            <th width="20%">Тег</th>
+                            <th>Опис</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>&lt;h1&gt;-&lt;h6&gt;</td><td>Заголовки (h1 - найважливіший).</td></tr>
+                        <tr><td>&lt;p&gt;</td><td>Параграф (абзац).</td></tr>
+                        <tr><td>&lt;a&gt;</td><td>Гіперпосилання (атрибут href).</td></tr>
+                        <tr><td>&lt;ul&gt; / &lt;ol&gt;</td><td>Маркований / Нумерований список.</td></tr>
+                        <tr><td>&lt;li&gt;</td><td>Елемент списку.</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section id="media">
+                <h2>Медіа контент</h2>
+                <table class="styled-table">
+                    <thead>
+                        <tr>
+                            <th width="20%">Тег</th>
+                            <th>Опис</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>&lt;img&gt;</td><td>Зображення (одиночний тег).</td></tr>
+                        <tr><td>&lt;video&gt;</td><td>Відео-плеєр.</td></tr>
+                        <tr><td>&lt;audio&gt;</td><td>Аудіо-плеєр.</td></tr>
+                        <tr><td>&lt;iframe&gt;</td><td>Вбудовування іншого сайту (наприклад, YouTube).</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+             <section id="forms">
+                <h2>Інтерактивні форми</h2>
+                <table class="styled-table">
+                    <thead>
+                        <tr>
+                            <th width="20%">Тег</th>
+                            <th>Опис</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>&lt;form&gt;</td><td>Обгортка для форми.</td></tr>
+                        <tr><td>&lt;input&gt;</td><td>Поле вводу (текст, чекбокс, радіо).</td></tr>
+                        <tr><td>&lt;textarea&gt;</td><td>Багаторядкове поле вводу.</td></tr>
+                        <tr><td>&lt;button&gt;</td><td>Кнопка.</td></tr>
+                    </tbody>
+                </table>
+            </section>
+
+        </main>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Розробник: <strong>Погосян Арман Таронікович</strong>, група <strong>ВІТ-3</strong></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

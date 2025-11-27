@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Погосян Арман Таронікович">
+    <title>Головна | HTML GURU</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Source+Code+Pro&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">HTML<span>GURU</span></div>
+        <nav class="top-nav">
+            <!-- Активне посилання виділимо класом, якщо потрібно, або просто залишимо -->
+            <a href="index.html" class="active">Головна</a>
+            <a href="reference.html">Довідник тегів</a>
+            <a href="resources.html">Джерела</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        
+        <aside class="sidebar">
+            <h3>Навігація</h3>
+            <ul>
+                <li><a href="#intro">Вступ</a></li>
+                <li><a href="#history">Історія HTML</a></li>
+                <li><a href="#structure">Структура</a></li>
+                <li><a href="#semantic">Семантика</a></li>
+            </ul>
+        </aside>
+
+        <main class="content">
+            <section id="intro">
+                <h1>Основи HTML</h1>
+                <p>Вітаю на навчальному ресурсі. Цей сайт розроблено для систематизації знань з мови розмітки гіпертексту.</p>
+                <div class="note">
+                    HTML — це стандартна мова розмітки документів у Всесвітній павутині.
+                </div>
+            </section>
+
+            <!-- СЕКЦІЯ ІСТОРІЇ -->
+            <section id="history">
+                <div class="section-header">
+                    <p class="subtitle">Розвиток</p>
+                    <h2>Історія створення</h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="timeline">
+                    <!-- 1991 -->
+                    <div class="timeline-item">
+                        <div class="timeline-icon color-orange">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                        </div>
+                        <div class="timeline-content">
+                            <h3>1991: Початок</h3>
+                            <p>Тім Бернерс-Лі створює першу версію HTML. Вона була дуже простою і призначалася для обміну науковими документами.</p>
+                        </div>
+                    </div>
+
+                    <!-- 1999 -->
+                    <div class="timeline-item">
+                        <div class="timeline-icon color-blue">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                        </div>
+                        <div class="timeline-content">
+                            <h3>1999: HTML 4.01</h3>
+                            <p>Стандарт, який протримався понад 10 років. Він відокремив структуру від стилів (CSS).</p>
+                        </div>
+                    </div>
+
+                    <!-- 2014-2025 -->
+                    <div class="timeline-item">
+                        <div class="timeline-icon color-green">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l2 12 8 3 8-3 2-12-10-5z"></path><path d="M12 22V12"></path></svg>
+                        </div>
+                        <div class="timeline-content">
+                            <h3>2014 — 2025: HTML5 Living Standard</h3>
+                            <p>Сучасний стандарт, що постійно оновлюється. Підтримка мультимедіа, API, семантики та мобільних пристроїв.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="structure">
+                <h2>Структура документа</h2>
+                <div class="code-block">
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="uk"&gt;
+  &lt;head&gt;
+    &lt;title&gt;Назва&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    Контент
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                </div>
+            </section>
+
+            <section id="semantic">
+                <h2>Семантичні теги</h2>
+                <p>Використання тегів <code>header</code>, <code>nav</code>, <code>main</code>, <code>footer</code> дозволяє пошуковим системам краще розуміти ваш сайт.</p>
+            </section>
+
+        </main>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Розробник: <strong>Погосян Арман Таронікович</strong>, група <strong>ВІТ-3</strong></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
